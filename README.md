@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Livetha Sree — Portfolio
 
 Personal portfolio for data analyst and data scientist applications. Content lives in `src/data` so pages can be updated without editing layout components.
@@ -51,3 +52,6 @@ npm run preview
 - Add `VITE_WEB3FORMS_ACCESS_KEY` in the project environment settings
 
 `vercel.json` rewrites all routes to `index.html` so React Router pages work on refresh.
+=======
+# livetha-portfolio
+>>>>>>> 63f1ac8ef3602515ccff56b67f9d51fd07a3e4e9
